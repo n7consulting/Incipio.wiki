@@ -39,3 +39,8 @@ Déplacez là vers un dossier partagé et créez un lien avec le dossier des bin
 `sudo ln -sf /usr/local/share/$PHANTOM_JS/bin/phantomjs /usr/local/bin`
 
 Verifiez que PhantomJS est bien installé : `phantomjs --version`
+
+
+### Permettre l'upload de documents-types
+
+Les documents types sont uploadés dans `/data/incipio/documents` Le lien dans le dossier /documents du répertoire /web n'est ensuite qu'un symlink. Il faut donc s'assurer que `/data/incipio/documents` est autorisé en écriture pour le serveur web.
